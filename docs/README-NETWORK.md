@@ -1,0 +1,4 @@
+# Stage 30 experimental RTL8125 MAC loopback
+After stage 13 press Enter. This adds a single 60-byte Ethernet frame DMA TX/RX test with internal MAC loopback and byte comparison. No IP stack or external peer is required. External LAN/PHY transmission is not verified. RTL8125 revision-specific PHY/MAC initialization is not implemented; loopback may fail on actual hardware. Disconnect the RTL8125 cable for this first test to avoid unintended external traffic if loopback is unsupported. The Intel NIC is untouched. On timeout the test reports failure and attempts reset and disables bus mastering; DMA pages are retained if shutdown cannot be confirmed. Reboot after testing. Stages 14–29 are unchanged. Built with Clang/LLD; MSVC/MASM and physical hardware not tested.
+
+V1.3.0 supersedes previous format instructions: see README-FAT32.md.
