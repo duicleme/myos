@@ -1,0 +1,8 @@
+/build/
+/BOOTX64.EFI
+/EDITOR.ELF
+/DUSK.ELF
+/.vs/
+*.obj
+*.pdb
+__pycache__/
